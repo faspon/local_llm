@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Local LLMs</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/theme/black.css">
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+      <!-- One file per chapter; add a line here for each new chapter. -->
+      <section data-markdown="chapters/terminology.md" data-separator="^\n---\n" data-separator-vertical="^\n--\n"></section>
+      <section data-markdown="chapters/01-intro.md" data-separator="^\n---\n" data-separator-vertical="^\n--\n"></section>
+      <section data-markdown="chapters/02-setup.md" data-separator="^\n---\n" data-separator-vertical="^\n--\n"></section>
+      <section data-markdown="chapters/03-conclusion.md" data-separator="^\n---\n" data-separator-vertical="^\n--\n"></section>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/dist/reveal.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/plugin/markdown/markdown.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@5/plugin/notes/notes.js"></script>
+  <script>
+    Reveal.initialize({ hash: true, plugins: [RevealMarkdown, RevealNotes] });
+  </script>
+</body>
+</html>
