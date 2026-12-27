@@ -33,7 +33,7 @@ jobs:
       - name: Upload presentation
         uses: actions/upload-pages-artifact@v4
         with:
-          path: docs
+          path: chapters
 
       - name: Deploy
         id: deployment
